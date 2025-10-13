@@ -1,36 +1,127 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Top Fits
+
+A modern, animated landing page built with Next.js 15, featuring smooth scroll animations and interactive UI components.
+
+## About
+
+Top Fits is a contemporary web application showcasing advanced web development techniques with a focus on user experience. The project features smooth animations powered by GSAP and Lenis, responsive design with Tailwind CSS, and a modular component architecture. Built with the latest React 19 and Next.js 15, it demonstrates modern best practices in web development including server components, optimized fonts, and performant animations.
+
+## Features
+
+- ⚡ **Next.js 15** - Built with the latest App Router
+- 🎨 **Modern UI** - Radix UI components with Tailwind CSS
+- ✨ **Smooth Animations** - GSAP and Lenis for fluid scroll experiences
+- 🎯 **Interactive Sections** - Hero, Advantages, Client testimonials, Step guides, and CTA sections
+- 📱 **Responsive Design** - Mobile-first approach with Tailwind CSS
+- 🚀 **Performance Optimized** - Turbopack for fast development builds
+- 🎭 **Custom Components** - Gradient buttons, loaders, icons, and more
+
+## Tech Stack
+
+- **Framework:** Next.js 15.4.6
+- **UI Library:** React 19.1.0
+- **Styling:** Tailwind CSS 4
+- **Animations:** GSAP, Lenis
+- **Components:** Radix UI (Avatar, Dropdown Menu)
+- **Icons:** Lucide React
+- **Slider:** Swiper
+- **TypeScript:** Full type safety
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js 20 or higher
+- npm, yarn, pnpm, or bun
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/spence709/top-fits.git
+
+# Navigate to the project directory
+cd top-fits
+
+# Install dependencies
+npm install
+```
+
+### Development
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser to see the application.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+The app will automatically redirect from the root to `/home`.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Build
 
-## Learn More
+Create a production build:
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run build
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Start Production Server
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm start
+```
 
-## Deploy on Vercel
+### Lint
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Run the linter:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run lint
+```
+
+## Project Structure
+
+```
+top-fits/
+├── app/                    # Next.js App Router
+│   ├── (public)/          # Public routes group
+│   │   └── home/          # Home page with sections
+│   ├── globals.css        # Global styles
+│   ├── layout.tsx         # Root layout
+│   └── page.tsx           # Root page (redirects to /home)
+├── components/            # Reusable components
+│   ├── custom/           # Custom components (buttons, icons, etc.)
+│   ├── layout/           # Layout components
+│   └── ui/               # UI primitives
+├── constants/            # Application constants
+├── lib/                  # Utility libraries
+└── public/              # Static assets
+```
+
+## Key Sections
+
+The home page includes:
+
+- **Hero Section** - Eye-catching introduction
+- **Advantage Section** - Key benefits and features
+- **Support Section** - Customer support information
+- **Client Section** - Client testimonials
+- **Step Section** - Process walkthrough
+- **Guide Steps** - Detailed guidance
+- **Why Our Links** - Value propositions
+- **CTA Section** - Call-to-action
+- **Goodbye Slider** - Interactive closing section
+
+## Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
+
+## License
+
+This project is private and proprietary.
+
+## Repository
+
+[https://github.com/spence709/top-fits](https://github.com/spence709/top-fits)
